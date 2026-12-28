@@ -28,7 +28,7 @@ export class ProductPage{
           await expect (this.page.locator('//span[text()="2"]')).toHaveText("2")
           await this.cart.click()
     }
-
+       // checkout
     async checkout1(){
          await this.checkout.click()
     }
